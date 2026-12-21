@@ -206,8 +206,6 @@ function showError(message) {
 // Button event
 saveSongButton.addEventListener('click', saveSong);
 
-// Initialize page
+// Initialize 
 initializeSupabase();
-initializeSongDetails();
-
-initializePage();
+loadSongDetails();
