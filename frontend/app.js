@@ -73,7 +73,7 @@ async function getSongs(genreId = selectedGenreId) {
     try {
 
         const response = await fetch(
-            `http://localhost:3000/api/songs?limit=20&genreId=${genreId}`
+            `/api/songs?limit=20&genreId=${genreId}`
         );
 
         if (!response.ok) {
