@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Navigation -->
+<header class="navbar">
+    <a href="index.html" class="logo">TrendTune<span>.</span></a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="trending.html">Trending</a>
+        <a href="#genres">Genres</a>
+        <a href="about.html">About</a>
+        <a href="charts.html">Charts</a>
+        <a href="profile.html" class="profile-link">Profile</a>
+
+    </nav>
+</header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TrendTune | About</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<script type="module" src="app.js"></script>
+
+<body>
+
+    <!-- Trending carousel -->
+    <section id="trending" class="trending-section">
+
+        <div class="section-topline">
+            <span>02 / THE CURRENT ROTATION</span>
+            <span>POWERED BY DEEZER</span>
+        </div>
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE MOST PLAYED</p>
+                <h2>Trending now.</h2>
+                <p class="section-description">
+                    A snapshot of popular tracks from the Deezer chart.
+                </p>
+            </div>
+
+            <div class="carousel-controls">
+                <span class="drag-hint">DRAG TO EXPLORE</span>
+
+                <button id="previous-button" class="carousel-arrow"
+                    aria-label="Scroll to previous songs">←</button>
+
+                <button id="next-button" class="carousel-arrow"
+                    aria-label="Scroll to next songs">→</button>
+            </div>
+        </div>
+
+        <div class="carousel-frame">
+            <div id="song-container"
+                class="song-grid"
+                aria-label="Trending songs"
+                tabindex="0">
+            </div>
+        </div>
+
+        <div class="carousel-bottom">
+            <p id="loading-message" aria-live="polite">
+                Loading the latest chart...
+            </p>
+
+            <p id="error-message" class="error" role="alert"></p>
+
+            <button id="refresh-button" class="refresh-button">
+                Refresh chart ↻
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Genre exploration -->
+    <section id="genres" class="genre-section">
+
+        <div class="section-topline">
+            <span>03 / FIND YOUR SOUND</span>
+            <span>EXPLORE BY GENRE</span>
+        </div>
+
+        <div class="genre-intro">
+            <p class="eyebrow">FIND YOUR SOUND</p>
+
+            <h2>
+                Every genre has<br>
+                a story.
+            </h2>
+        </div>
+
+        <div class="genre-content">
+
+            <p>
+                Explore popular tracks from different corners
+                of the music world. Select a genre to see what's
+                currently making waves.
+            </p>
+
+            <div class="genre-list" id="genre-list">
+
+                <button class="genre-button active"
+                    data-genre-id="0"
+                    aria-pressed="true">ALL</button>
+
+                <button class="genre-button"
+                    data-genre-id="132"
+                    aria-pressed="false">POP</button>
+
+                <button class="genre-button"
+                    data-genre-id="116"
+                    aria-pressed="false">HIP-HOP</button>
+
+                <button class="genre-button"
+                    data-genre-id="165"
+                    aria-pressed="false">R&B</button>
+
+                <button class="genre-button"
+                    data-genre-id="152"
+                    aria-pressed="false">ROCK</button>
+
+                <button class="genre-button"
+                    data-genre-id="106"
+                    aria-pressed="false">ELECTRONIC</button>
+
+                <button class="genre-button"
+                    data-genre-id="85"
+                    aria-pressed="false">INDIE</button>
+
+            </div>
+
+            <p class="genre-note">
+                SELECT A GENRE TO EXPLORE ITS CHART
+            </p>
+
+        </div>
+
+        <div class="genre-results">
+
+            <div class="genre-results-heading">
+                <div>
+                    <p class="eyebrow">CURRENTLY EXPLORING</p>
+                    <h3 id="selected-genre-title">All genres</h3>
+                </div>
+
+                <span id="genre-song-count">DEEZER CHART</span>
+            </div>
+
+            <div id="genre-song-container"
+                class="song-grid"
+                aria-label="Songs in selected genre">
+            </div>
+
+            <div class="genre-status">
+                <p id="genre-loading-message" aria-live="polite"></p>
+
+                <p id="genre-error-message"
+                    class="error"
+                    role="alert">
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JavaScript -->
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>

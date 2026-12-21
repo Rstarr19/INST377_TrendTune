@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TrendTune | About</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">TrendTune<span>.</span></a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#trending">Trending</a>
+            <a href="trending.html#genres">Genres</a>
+            <a href="about.html">About</a>
+            <a href="charts.html">Charts</a>
+            <a href="profile.html" class="profile-link">Profile</a>
+        </nav>
+    </header>
+
+    <main class="about-page">
+
+        <!-- About -->
+        <section id="about" class="about-section">
+
+            <div class="about-number">04 / ABOUT TRENDTUNE</div>
+
+            <div class="about-content">
+                <h2>
+                    Follow the music.<br>
+                    Understand the trends.
+                </h2>
+
+                <p>
+                    TrendTune makes music trends easier to explore.
+                    Use it to understand music trends across genres
+                    and discover new and popular music.
+                    
+                </p>
+            </div>
+
+            <div class="about-mark">TT.</div>
+
+        </section>
+
+        <!-- Deezer API Section-->
+        <section class="about-block">
+
+            <div class="section-topline">
+                <span>THE DATA</span>
+                <span>Powered by Deezer</span>
+            </div>
+
+            <div class="about-block-grid">
+
+                <div>
+                    <p class="eyebrow">WHERE THE MUSIC COMES FROM</p>
+                    <h2>What is Deezer API?</h2>
+                </div>
+
+                <div class="about-block-text">
+                    <p>
+                        The Deezer API allows users to 
+                        "search the Deezer catalog and get structured JSON with Deezer 
+                        ids, ISRCs, durations, popularity ranks and preview links, 
+                        in the catalog of the country you choose."
+                    </p>
+
+                    <p>
+                        TrendTune uses the API's chart data to discover what
+                        songs are popular right now. For every song, Deezer
+                        returns details like the title or artist,
+                        and a link to listen on Deezer. TrendTune also uses a 
+                        unique feature, displaying a short preview clip.
+                    </p>
+
+                    <p>
+                        Charts can be narrowed down by genre. Each
+                        genre has its own ID number, and TrendTune sends that
+                        number to Deezer to get that genre's chart. The charts 
+                        return different information that is attached to each song.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- How it works -->
+        <section class="about-block">
+
+            <div class="section-topline">
+                <span>UNDER THE HOOD</span>
+                <span>How it works</span>
+            </div>
+
+            <div class="about-block-heading">
+                <p class="eyebrow">FROM CHART TO SCREEN</p>
+                <h2>How TrendTune works.</h2>
+            </div>
+
+            <div class="about-steps">
+
+                <article class="about-step">
+                    <span class="about-step-number">01</span>
+                    <h3>You pick a genre</h3>
+                    <p>
+                        Choosing "All," Pop, Hip-Hop, or another genre
+                        tells the app which chart to look up.
+                    </p>
+                </article>
+
+                <article class="about-step">
+                    <span class="about-step-number">02</span>
+                    <h3>The server asks Deezer</h3>
+                    <p>
+                        TrendTune's own server requests that chart from the
+                        Deezer API and cleans the response so the
+                        website only gets what it needs.
+                    </p>
+                </article>
+
+                <article class="about-step">
+                    <span class="about-step-number">03</span>
+                    <h3>Songs appear as cards</h3>
+                    <p>
+                        Each track becomes a card with artwork, title,
+                        artist, and a link to listen on Deezer.
+                    </p>
+                </article>
+
+                <article class="about-step">
+                    <span class="about-step-number">04</span>
+                    <h3>Save what you love</h3>
+                    <p>
+                        Signed-in listeners can save songs. Your collection
+                        is stored in a database and shows up on your
+                        profile page.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- What you can do -->
+        <section class="about-block">
+
+            <div class="section-topline">
+                <span>FEATURES</span>
+                <span>What you can do</span>
+            </div>
+
+            <div class="about-block-heading">
+                <p class="eyebrow">EXPLORE, SAVE, REPEAT</p>
+                <h2>What you can do here.</h2>
+            </div>
+
+            <ul class="about-list">
+
+                <li>Explore Trending Music</li>
+                <li>Browse By Genre</li>
+                <li>Save Songs you Enjoy</li>
+                <li>Discover Charts with Song Information</li>

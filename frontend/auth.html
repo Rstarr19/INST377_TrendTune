@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Account | TrendTune</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="auth-page">
+
+    <!-- Navigation -->
+    <header class="auth-navbar">
+
+        <a href="/" class="auth-logo">
+            TrendTune<span>.</span>
+        </a>
+
+        <a href="/" class="auth-home-link">
+            BACK TO DISCOVER
+        </a>
+
+    </header>
+
+    <!-- Authentication Form -->
+    <main class="auth-main">
+
+        <section class="auth-container">
+
+            <p class="auth-eyebrow">
+                YOUR PERSONAL MUSIC COLLECTION
+            </p>
+
+            <h1 id="auth-heading">
+                Welcome back.
+            </h1>
+
+            <p class="auth-description" id="auth-description">
+                Sign in to revisit your favorite songs and explore what's trending.
+            </p>
+
+            <div id="auth-message" class="auth-message" hidden></div>
+
+            <form id="auth-form" class="auth-form">
+
+                <label for="email">EMAIL ADDRESS</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="password">PASSWORD</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button type="submit" id="auth-submit" class="auth-button">
+                    SIGN IN
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+
+                <span id="auth-switch-text">
+                    New to TrendTune?
+                </span>
+
+                <button type="button" id="auth-toggle">
+                    Create an account
+                </button>
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="auth-footer">
+        <p>TRENDTUNE. / DISCOVER WHAT'S PLAYING.</p>
+    </footer>
+
+    <script type="module" src="auth.js"></script>
+
+</body>
+</html>

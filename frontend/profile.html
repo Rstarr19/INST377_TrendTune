@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TrendTune | My Profile</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">TrendTune<span>.</span></a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#trending">Trending</a>
+            <a href="trending.html#genres">Genres</a>
+            <a href="index.html#about">About</a>
+            <a href="charts.html">Charts</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <main class="profile-page">
+
+        <!-- Profile Introduction -->
+        <section class="profile-header">
+
+            <div class="section-topline">
+                <span>05 / YOUR MUSIC COLLECTION</span>
+                <span>TRENDTUNE PROFILE</span>
+            </div>
+
+            <div class="profile-intro">
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL SPACE</p>
+
+                    <h1>My Profile.</h1>
+
+                    <p class="profile-description">
+                        Your music collection, all in one place.
+                        Keep track of the songs you love and
+                        discover what's next.
+                    </p>
+                </div>
+
+                <div class="profile-art">
+                    <span>TT.</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Profile Information -->
+        <section class="profile-information">
+
+            <div class="profile-section-heading">
+                <div>
+                    <p class="eyebrow">YOUR ACCOUNT</p>
+                    <h2>About you.</h2>
+                </div>
+            </div>
+
+            <div class="profile-details">
+
+                <div class="profile-avatar">
+                    TT.
+                </div>
+
+                <div class="profile-user-info">
+                    <h3>Music Listener</h3>
+                    <p>Your TrendTune profile</p>
+                </div>
+
+                <span class="profile-status">
+                    MUSIC ENTHUSIAST
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- Saved Songs -->
+        <section class="saved-songs-section" id="saved-songs">
+
+            <div class="section-topline">
+                <span>06 / YOUR LIBRARY</span>
+                <span>PERSONAL COLLECTION</span>
+            </div>
+
+            <div class="saved-songs-heading">
+
+                <div>
+                    <p class="eyebrow">YOUR COLLECTION</p>
+                    <h2>Saved Songs.</h2>
+
+                    <p class="saved-songs-description">
+                        The tracks you've bookmarked while exploring
+                        TrendTune.
+                    </p>
+                </div>
+
+                <div class="saved-song-count">
+                    <span id="saved-song-count">0</span>
+                    <p>SONGS SAVED</p>
+                </div>
+
+            </div>
+
+            <!-- Saved songs will be inserted here -->
+            <div id="saved-song-container" class="saved-song-grid">
+
+            </div>
+
+            <!-- Empty state -->
+            <div id="empty-saved-state" class="empty-saved-state">
+
+                <div class="empty-saved-art">
+                    ♫
+                </div>
+
+                <h3>Nothing in rotation yet.</h3>
+
+                <p>
+                    You haven't saved any songs yet.
+                    Explore the charts and bookmark the tracks
+                    you want to keep.
+                </p>
+
+                <a href="index.html#trending" class="primary-button">
+                    Explore trending songs
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="index.html" class="footer-logo">TrendTune.</a>
+
+        <p>Music discovery powered by Deezer data.</p>
+
+        <a href="index.html#home" class="back-to-top">
+            BACK TO HOME ↑
+        </a>
+    </footer>
+
+    <script type="module" src="profile.js"></script>
+
+</body>
+</html>

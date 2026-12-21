@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Navigation -->
+<header class="navbar">
+    <a href="index.html" class="logo">TrendTune<span>.</span></a>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="trending.html">Trending</a>
+        <a href="trending.html#genres">Genres</a>
+        <a href="about.html">About</a>
+        <a href="charts.html">Charts</a>
+        <a href="profile.html" class="profile-link">Profile</a>
+
+    </nav>
+</header>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Song Details | TrendTune</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="song-detail-page">
+
+    <!-- Navigation -->
+    <header class="song-navbar">
+
+        <a href="/" class="song-logo">
+            TrendTune<span>.</span>
+        </a>
+
+        <a href="/" class="back-link">
+            ← BACK TO DISCOVER
+        </a>
+
+    </header>
+
+    <main class="song-detail-main">
+
+        <p class="eyebrow">TREND TUNE / MUSIC ARCHIVE</p>
+
+        <div id="song-loading" class="song-status">
+            Loading song details...
+        </div>
+
+        <div id="song-error" class="song-error" hidden>
+            Unable to load this song. Please return to Discover.
+        </div>
+
+        <!-- Song information will be inserted here -->
+        <section id="song-details" class="song-detail-layout" hidden>
+
+            <div class="song-artwork-container">
+
+                <img
+                    id="song-cover"
+                    class="song-detail-cover"
+                    src=""
+                    alt="Album artwork"
+                >
+
+                <p class="artwork-caption">
+                    THE ALBUM COVER / ORIGINAL ARTWORK
+                </p>
+
+            </div>
+
+            <div class="song-information">
+
+                <p class="song-label">NOW EXPLORING</p>
+
+                <h1 id="song-title"></h1>
+
+                <h2 id="song-artist"></h2>
+
+                <div class="song-divider"></div>
+
+                <div class="song-metadata">
+
+                    <div>
+                        <span>ALBUM</span>
+                        <p id="song-album"></p>
+                    </div>
+
+                    <div>
+                        <span>RELEASE DATE</span>
+                        <p id="song-release"></p>
+                    </div>
+
+                    <div>
+                        <span>DURATION</span>
+                        <p id="song-duration"></p>
+                    </div>
+
+                    <div>
+                        <span>EXPLICIT LYRICS</span>
+                        <p id="song-explicit"></p>
+                    </div>
+
+                </div>
+
+                <div class="song-preview-section" id="preview-section">
+
+                    <p class="song-label">TAKE A LISTEN</p>
+
+                    <audio id="song-preview" controls>
+                        Your browser does not support audio playback.
+                    </audio>
+
+                    <p class="preview-caption">
+                        Preview provided by Deezer.
+                    </p>
+
+                </div>
+
+                <a
+                    id="deezer-link"
+                    class="deezer-button"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LISTEN ON DEEZER
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="song-footer">
+        <p>TRENDTUNE. / DISCOVER WHAT'S PLAYING.</p>
+    </footer>
+
+    <script src="song.js"></script>
+
+</body>
+</html>

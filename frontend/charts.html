@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TrendTune | Charts</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">TrendTune<span>.</span></a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html#home">Home</a>
+            <a href="trending.html">Trending</a>
+            <a href="trending.html#genres">Genres</a>
+            <a href="about.html">About</a>
+            <a href="charts.html" aria-current="page">Charts</a>
+            <a href="profile.html" class="profile-link">Profile</a>
+        </nav>
+    </header>
+
+    <main class="charts-page">
+
+        <!-- Page introduction -->
+        <section class="charts-header">
+
+            <div class="section-topline">
+                <span>07 / THE NUMBERS</span>
+                <span>CHART DATA FROM DEEZER</span>
+            </div>
+
+            <div class="charts-intro">
+
+                <div>
+                    <p class="eyebrow">MUSIC, BY THE NUMBERS</p>
+                    <h1>The Charts.</h1>
+
+                    <p class="charts-description">
+                        A closer look at what's popular right now:
+                        the top tracks, the artists who keep showing up,
+                        and how genres compare.
+                    </p>
+                </div>
+
+                <div class="genre-picker">
+                    <label for="genre-select">CHOOSE A GENRE</label>
+                    <select id="genre-select"></select>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+        <section class="charts-section">
+
+            <p id="chart-status" class="chart-status" aria-live="polite"></p>
+
+            <div class="chart-grid">
+
+                <article class="chart-card wide">
+                    <h3>Top 10 tracks.</h3>
+                    <p>Ranked by Deezer's popularity score for the selected genre.</p>
+                    <div class="chart-box">
+                        <canvas id="top-tracks-chart"
+                            role="img"
+                            aria-label="Bar chart of the top 10 tracks by Deezer rank"></canvas>
+                    </div>
+                </article>
+
+                <article class="chart-card">
+                    <h3>Artists on repeat.</h3>
+                    <p>Artists with the most songs in the Top 50.</p>
+                    <div class="chart-box">
+                        <canvas id="top-artists-chart"
+                            role="img"
+                            aria-label="Bar chart of artists with the most songs in the chart"></canvas>
+                    </div>
+                </article>
+
+                <article class="chart-card">
+                    <h3>Explicit or clean?</h3>
+                    <p>How many Top 50 tracks carry an explicit label.</p>
+                    <div class="chart-box">
+                        <canvas id="explicit-chart"
+                            role="img"
+                            aria-label="Doughnut chart of explicit versus clean tracks"></canvas>
+                    </div>
+                </article>
+
+                <article class="chart-card wide">
+                    <h3>Song length by genre.</h3>
+                    <p>Average length, in minutes, of each genre's Top 50.</p>
+                    <div class="chart-box">
+                        <canvas id="length-chart"
+                            role="img"
+                            aria-label="Bar chart of average song length by genre"></canvas>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="index.html" class="footer-logo">TrendTune.</a>
+
+        <p>Music discovery powered by Deezer data.</p>
+
+        <a href="index.html#home" class="back-to-top">BACK TO HOME</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <script src="charts.js"></script>
+
+</body>
+</html>
