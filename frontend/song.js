@@ -207,9 +207,7 @@ function showError(message) {
 saveSongButton.addEventListener('click', saveSong);
 
 // Initialize page
-async function initializePage() {
-    await initializeSupabase();
-    await loadSongDetails();
-}
+initializeSupabase();
+initializeSongDetails();
 
 initializePage();
