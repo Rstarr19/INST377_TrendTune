@@ -52,7 +52,12 @@ app.get('/api', (req, res) => {
     });
 });
 
-// Start server
-app.listen(PORT, () => {
-    console.log(`TrendTune server running at http://localhost:${PORT}`);
-});
+// Export the Express app for Vercel
+module.exports = app;
+
+// Start the server locally during development
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`TrendTune server running at http://localhost:${PORT}`);
+    });
+}
