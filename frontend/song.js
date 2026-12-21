@@ -19,7 +19,7 @@ const songPreview = document.getElementById('song-preview');
 const previewSection = document.getElementById('preview-section');
 
 const deezerLink = document.getElementById('deezer-link');
-const saveSongButton = document.getElementById('save-song-button');
+const saveSongButton = document.getElementById('save-song-button-songs');
 
 let supabase;
 let currentSong;
