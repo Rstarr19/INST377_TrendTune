@@ -1623,7 +1623,7 @@ nav a {
 
 }
 
-/* Save button on the home page cards */
+/* Save button on the cards */
 .save-song-button {
     display: block;
     margin-top: 12px;
@@ -1651,6 +1651,44 @@ nav a {
     opacity: 0.5;
     cursor: wait;
 }
+
+
+/*Save song button song info*/
+.save-song-button-songs {
+    display: block;
+    width: 100%;
+    margin-top: 14px;
+    padding: 16px 22px;
+
+    background: transparent;
+    color: var(--burgundy);
+
+    border: 1px solid var(--burgundy);
+
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.save-song-button-songs:hover {
+    background: var(--burgundy);
+    color: var(--paper);
+}
+
+.save-song-button-songs.saved {
+    background: var(--burgundy);
+    color: var(--paper);
+}
+
+.save-song-button-songs:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
 
 /*Charts */
 
